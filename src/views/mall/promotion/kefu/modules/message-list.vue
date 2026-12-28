@@ -22,6 +22,7 @@ import { isEmpty, safeJsonParse, debounce } from '@/utils'
 import { KeFuMessageContentTypeEnum, UserTypeEnum } from '@/utils/constants'
 import { formatDateTime } from '@/utils/date'
 
+import MessageItem from './message/message-item.vue'
 import OrderItem from './message/order-item.vue'
 import ProductItem from './message/product-item.vue'
 import { useEmoji } from './tools/emoji'

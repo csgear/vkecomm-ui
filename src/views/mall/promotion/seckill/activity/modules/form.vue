@@ -22,6 +22,7 @@ import { cloneDeep, yuanToFen, fenToYuan } from '@/utils'
 import { getPropertyList } from '@/views/mall/utils'
 
 import { SpuAndSkuList, SpuSelect } from '../../../components'
+import { SeckillConfigSelect } from '../../config/components'
 
 /** 选择的商品 SPU，SKU 带秒杀商品配置 */
 interface SpuExtension extends ProductSpuRespVO {
